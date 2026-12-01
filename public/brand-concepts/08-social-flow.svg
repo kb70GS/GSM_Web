@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-labelledby="title">
+  <title id="title">Social flow mark</title>
+  <path d="M68 20a40 40 0 1 0 2 80" fill="none" stroke="#4b3b76" stroke-linecap="round" stroke-width="12"/>
+  <path d="M55 60h34" fill="none" stroke="#4b3b76" stroke-linecap="round" stroke-width="12"/>
+  <circle cx="94" cy="60" r="7" fill="#e29b5b"/>
+  <circle cx="105" cy="40" r="5" fill="#e29b5b"/>
+  <circle cx="106" cy="80" r="5" fill="#e29b5b"/>
+</svg>

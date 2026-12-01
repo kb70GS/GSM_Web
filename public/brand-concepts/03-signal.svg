@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-labelledby="title">
+  <title id="title">Social signal</title>
+  <path d="M72 25a38 38 0 1 0 1 70" fill="none" stroke="#a94836" stroke-linecap="round" stroke-width="13"/>
+  <path d="M55 60h33" fill="none" stroke="#a94836" stroke-linecap="round" stroke-width="13"/>
+  <circle cx="74" cy="60" r="6" fill="#fbf4eb"/>
+  <path d="M88 43c8 4 12 10 12 17s-4 13-12 17M96 32c13 7 20 17 20 28s-7 21-20 28" fill="none" stroke="#252b38" stroke-linecap="round" stroke-width="6"/>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-labelledby="title">
+  <title id="title">Media in motion</title>
+  <rect x="12" y="14" width="72" height="91" rx="12" fill="#583f82"/>
+  <rect x="22" y="25" width="52" height="36" rx="5" fill="#f4f0f8"/>
+  <path d="M43 34v18l15-9z" fill="#e2aa41"/>
+  <rect x="23" y="70" width="34" height="6" rx="3" fill="#c7badb"/>
+  <rect x="23" y="82" width="48" height="6" rx="3" fill="#c7badb"/>
+  <path d="m72 74 28-14 8 16-28 14z" fill="#e2aa41"/>
+  <path d="m79 87 12 20 12-6-12-20" fill="#583f82"/>
+  <circle cx="102" cy="36" r="7" fill="#e2aa41"/>
+</svg>

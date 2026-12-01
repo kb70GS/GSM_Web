@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-labelledby="title">
+  <title id="title">Social dialogue</title>
+  <path d="M14 20h60a17 17 0 0 1 17 17v25a17 17 0 0 1-17 17H47L27 94V79h-3A17 17 0 0 1 7 62V37a17 17 0 0 1 7-17Z" fill="#254b9b"/>
+  <path d="M55 48h48a13 13 0 0 1 13 13v20a13 13 0 0 1-13 13h-6v13L80 94H61a13 13 0 0 1-13-13V61a13 13 0 0 1 7-13Z" fill="#f0a36d"/>
+  <circle cx="31" cy="49" r="4" fill="#f4f6fb"/>
+  <circle cx="48" cy="49" r="4" fill="#f4f6fb"/>
+  <circle cx="65" cy="49" r="4" fill="#f4f6fb"/>
+  <path d="M69 70h28" stroke="#254b9b" stroke-linecap="round" stroke-width="5"/>
+</svg>
