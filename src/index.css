@@ -477,6 +477,10 @@ h2 span { color: #d89b00; }
   }
 }
 
+@media (hover: hover) and (pointer: fine) and (min-width: 641px) and (max-width: 980px) {
+  .service-row:hover { padding-left: 12px; }
+}
+
 [data-reveal] { opacity: 0; transform: translateY(24px); transition: opacity .65s ease, transform .65s ease; }
 [data-reveal].is-visible { opacity: 1; transform: translateY(0); }
 
@@ -508,8 +512,16 @@ h2 span { color: #d89b00; }
   .board-copy { font-size: 14px; }
   .hero h1 { font-size: clamp(42px, 6vw, 62px); }
   .section-wrap { padding-left: 6vw; padding-right: 6vw; }
-  .service-row { gap: 18px; grid-template-columns: 1fr 1fr; }
-  .service-note { display: none; }
+  .service-row {
+    align-items: center;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 12px;
+  }
+  .service-title { flex: 0 0 auto; min-width: 0; order: 1; }
+  .service-title h3 { min-width: 0; }
+  .service-row > p { flex: 0 0 calc(100% - 38px); margin: 14px 0 0 38px; order: 3; }
+  .service-note { align-self: center; flex: 0 0 auto; margin: 0; order: 2; }
   .features-section { gap: 50px; grid-template-columns: 1fr; }
   .features-intro > p { max-width: 600px; }
   .experience-stats { grid-column: 1; }
@@ -546,7 +558,8 @@ h2 span { color: #d89b00; }
   .business-heading > p, .career-heading > p { margin-top: 20px; }
   .service-row {
     align-items: start;
-    display: block;
+    display: flex;
+    column-gap: 8px;
     padding: 24px 5px;
     transition: opacity .65s ease, transform .65s ease;
   }
@@ -554,9 +567,14 @@ h2 span { color: #d89b00; }
     background: #fff7c8;
   }
   .service-row.is-visible { transform: none; }
-  .service-title { gap: 13px; }
-  .service-title h3 { font-size: 18px; }
-  .service-row > p { margin: 14px 0 0 38px; }
+  .service-title { gap: 7px; }
+  .service-title svg { height: 20px; width: 20px; }
+  .service-title h3 { font-size: clamp(13.5px, 4.2vw, 18px); white-space: nowrap; }
+  .service-note {
+    font-size: clamp(10px, 3vw, 12px);
+    padding: 4px 2px;
+    white-space: nowrap;
+  }
   .features-section { gap: 32px; padding-bottom: 92px; padding-top: 92px; }
   .features-intro h2 { margin-top: 23px; }
   .feature-row { padding: 22px 2px; }
