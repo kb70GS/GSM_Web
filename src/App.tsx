@@ -140,7 +140,7 @@ function App() {
     <div className="site-shell">
       <header className={`site-header${scrolled ? ' is-scrolled' : ''}`}>
         <a className="brand" href="#top" onClick={closeMenu} aria-label="GSマーケティング トップ">
-          <img className="header-logo" src="/images/gs-logo-full.svg" alt="GSマーケティング" />
+          <img className="header-logo" src="/images/gs-logo-header.png" alt="GSマーケティング" />
         </a>
         <nav className={`main-nav${menuOpen ? ' is-open' : ''}`} aria-label="メインナビゲーション">
           {navItems.map((item) => (
@@ -342,23 +342,14 @@ function App() {
 
       <footer className="site-footer">
         <div className="footer-main">
-          <div className="footer-grid" aria-label="フッターナビゲーション">
-            <nav className="footer-column footer-column-one" aria-label="私たち・入社の流れ">
-              <a href="#about">私たちについて</a>
-              <a href="#career">入社後の流れ</a>
-            </nav>
-            <nav className="footer-column footer-column-two" aria-label="事業・会社情報">
-              <a href="#business">事業内容</a>
-              <a href="#company">会社情報</a>
-            </nav>
-            <nav className="footer-column footer-column-three" aria-label="当社の特徴">
-              <a href="#features">当社の特徴</a>
-            </nav>
-            <div className="footer-column footer-column-four" aria-hidden="true" />
-            <div className="footer-column footer-column-five">
-              <a className="back-to-top" href="#top">ページトップへ</a>
-            </div>
-          </div>
+          <nav className="footer-grid" aria-label="フッターナビゲーション">
+            <a className="footer-about" href="#about">私たちについて</a>
+            <a className="footer-business" href="#business">事業内容</a>
+            <a className="footer-career" href="#career">入社後の流れ</a>
+            <a className="footer-company" href="#company">会社情報</a>
+            <a className="footer-features" href="#features">当社の特徴</a>
+            <a className="footer-top" href="#top">ページトップへ</a>
+          </nav>
         </div>
         <div className="footer-bottom">
           <p>© {new Date().getFullYear()} GSマーケティング</p>
