@@ -353,7 +353,7 @@ h2 span { color: #d89b00; }
 .onboarding-list {
   border-top: 4px solid #14243d;
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   list-style: none;
   margin: 58px 0 0;
   padding: 0;
@@ -361,6 +361,7 @@ h2 span { color: #d89b00; }
 .onboarding-step {
   border-bottom: 2px solid #14243d;
   min-height: 250px;
+  min-width: 0;
   padding: 28px 20px 30px 0;
   position: relative;
 }
@@ -543,8 +544,16 @@ h2 span { color: #d89b00; }
   .business-heading, .career-heading { display: block; }
   .business-heading h2, .career-heading h2 { margin-top: 24px; }
   .business-heading > p, .career-heading > p { margin-top: 20px; }
-  .service-row { align-items: start; display: block; padding: 24px 5px; }
-  .service-row:active { background: #fff7c8; }
+  .service-row {
+    align-items: start;
+    display: block;
+    padding: 24px 5px;
+    transition: opacity .65s ease, transform .65s ease;
+  }
+  .service-row:hover {
+    background: #fff7c8;
+  }
+  .service-row.is-visible { transform: none; }
   .service-title { gap: 13px; }
   .service-title h3 { font-size: 18px; }
   .service-row > p { margin: 14px 0 0 38px; }
@@ -553,8 +562,9 @@ h2 span { color: #d89b00; }
   .feature-row { padding: 22px 2px; }
   .feature-row h3 { font-size: 17px; }
   .experience-stats { grid-column: 1; }
-  .experience-stat-grid { grid-template-columns: 1fr 1fr; }
-  .experience-stat { min-height: 125px; padding: 18px 14px; }
+  .experience-stat-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .experience-stat { min-height: 125px; min-width: 0; padding: 18px 14px; }
+  .experience-stat strong { font-size: clamp(22px, 7.2vw, 30px); white-space: nowrap; }
   .onboarding-list { grid-template-columns: 1fr; margin-top: 36px; }
   .onboarding-step { min-height: 0; padding: 22px 0 58px; }
   .onboarding-step + .onboarding-step { border-left: 0; padding-left: 0; }
