@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# TODO: Replace the production-domain placeholder before launch.
+Sitemap: https://your-production-domain.example/sitemap.xml

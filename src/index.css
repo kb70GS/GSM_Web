@@ -109,7 +109,7 @@ button { font: inherit; }
 }
 .eyebrow span { background: #14243d; height: 4px; width: 42px; }
 .hero h1 {
-  font-size: clamp(48px, 6.4vw, 86px);
+  font-size: clamp(3rem, 6.4vw, 5.375rem);
   font-weight: 900;
   letter-spacing: -.055em;
   line-height: 1.12;
@@ -190,7 +190,7 @@ button { font: inherit; }
 .board-type {
   display: flex;
   flex-direction: column;
-  font-size: clamp(44px, 4.2vw, 58px);
+  font-size: clamp(2.75rem, 4.2vw, 3.625rem);
   font-weight: 900;
   letter-spacing: -.04em;
   line-height: 1.05;
@@ -204,7 +204,7 @@ button { font: inherit; }
   bottom: -18px;
   color: rgba(255,255,255,.07);
   font-family: Arial Black, sans-serif;
-  font-size: clamp(100px, 13vw, 180px);
+  font-size: clamp(6.25rem, 13vw, 11.25rem);
   line-height: 1;
   position: absolute;
   right: 16px;
@@ -226,7 +226,7 @@ button { font: inherit; }
 .about-section { background: #fffdf4; padding-bottom: 140px; padding-top: 140px; }
 .about-grid { align-items: start; display: grid; gap: 10%; grid-template-columns: 1fr 1fr; margin-top: 42px; }
 h2 {
-  font-size: clamp(38px, 4.6vw, 62px);
+  font-size: clamp(2.375rem, 4.6vw, 3.875rem);
   font-weight: 900;
   letter-spacing: -.04em;
   line-height: 1.28;
@@ -304,7 +304,7 @@ h2 span { color: #d89b00; }
   background: #ffdc38;
   border: 2px solid #14243d;
   display: inline-block;
-  font-size: clamp(18px, 2vw, 26px);
+  font-size: clamp(1.125rem, 2vw, 1.625rem);
   font-weight: 900;
   margin: 0 0 18px;
   padding: 12px 16px;
@@ -324,7 +324,7 @@ h2 span { color: #d89b00; }
 }
 .experience-stat strong {
   display: block;
-  font-size: clamp(34px, 4vw, 56px);
+  font-size: clamp(2.125rem, 4vw, 3.5rem);
   font-weight: 900;
   letter-spacing: -.05em;
   line-height: 1;
@@ -353,31 +353,49 @@ h2 span { color: #d89b00; }
 .onboarding-list {
   border-top: 4px solid #14243d;
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: minmax(0, 1fr);
   list-style: none;
   margin: 58px 0 0;
   padding: 0;
 }
 .onboarding-step {
+  align-items: start;
   border-bottom: 2px solid #14243d;
-  min-height: 250px;
+  display: grid;
+  grid-template-columns: 44px minmax(0, 1fr);
+  grid-template-rows: minmax(2.7em, auto) auto;
+  column-gap: 20px;
+  row-gap: 13px;
   min-width: 0;
-  padding: 28px 20px 30px 0;
+  padding: 26px 12px;
   position: relative;
 }
 .step-icon {
+  align-self: center;
   align-items: center;
   background: #fffdf4;
   border: 2px solid #14243d;
   display: flex;
   height: 44px;
+  grid-column: 1;
+  grid-row: 1;
   justify-content: center;
-  margin-bottom: 18px;
+  margin: 0;
   width: 44px;
 }
-.onboarding-step + .onboarding-step { border-left: 2px solid #14243d; padding-left: 22px; }
-.step-content h3 { font-size: 20px; font-weight: 900; margin: 0 0 13px; }
-.step-content p { font-size: 16px; font-weight: 700; line-height: 1.9; margin: 0; }
+.step-title {
+  align-content: center;
+  display: grid;
+  font-size: 20px;
+  font-weight: 900;
+  grid-column: 2;
+  grid-row: 1;
+  line-height: 1.35;
+  margin: 0;
+  min-height: 2.7em;
+  min-width: 0;
+}
+.step-description { font-size: 16px; font-weight: 700; grid-column: 2; grid-row: 2; line-height: 1.9; margin: 0; white-space: pre-line; }
 .career-support { background: #14243d; color: #fff; margin-top: 34px; padding: 32px 36px 34px; }
 .support-heading { align-items: center; display: flex; gap: 12px; }
 .support-heading svg { color: #ffdc38; stroke-width: 2.2; }
@@ -395,7 +413,7 @@ h2 span { color: #d89b00; }
   padding-bottom: 145px;
   padding-top: 140px;
 }
-.company-title h2 { font-size: clamp(38px, 4vw, 54px); margin-top: 25px; }
+.company-title h2 { font-size: clamp(2.375rem, 4vw, 3.375rem); margin-top: 25px; }
 .company-details { border-top: 4px solid #14243d; margin: 1px 0 0; }
 .company-details > div { border-bottom: 2px solid #14243d; display: grid; gap: 22px; grid-template-columns: 120px 1fr; padding: 20px 4px; }
 .company-details dt { font-size: 15px; font-weight: 900; }
@@ -477,6 +495,10 @@ h2 span { color: #d89b00; }
   }
 }
 
+@media (hover: hover) and (pointer: fine) and (min-width: 981px) {
+  .service-row:hover { padding-right: 2px; }
+}
+
 @media (hover: hover) and (pointer: fine) and (min-width: 641px) and (max-width: 980px) {
   .service-row:hover { padding-left: 12px; }
 }
@@ -510,7 +532,7 @@ h2 span { color: #d89b00; }
   .board-type { font-size: 38px; }
   .board-rule { margin: 16px 0 12px; }
   .board-copy { font-size: 14px; }
-  .hero h1 { font-size: clamp(42px, 6vw, 62px); }
+  .hero h1 { font-size: clamp(2.625rem, 6vw, 3.875rem); }
   .section-wrap { padding-left: 6vw; padding-right: 6vw; }
   .service-row {
     align-items: center;
@@ -525,8 +547,16 @@ h2 span { color: #d89b00; }
   .features-section { gap: 50px; grid-template-columns: 1fr; }
   .features-intro > p { max-width: 600px; }
   .experience-stats { grid-column: 1; }
-  .onboarding-list { grid-template-columns: repeat(2, 1fr); }
-  .onboarding-step:nth-child(3) { border-left: 0; padding-left: 0; }
+  .experience-stat {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    min-height: 150px;
+    padding: 22px;
+    text-align: left;
+  }
+  .experience-stat strong { font-size: clamp(2.25rem, 5vw, 2.875rem); }
+  .experience-stat p { font-size: 14px; margin-top: 10px; min-height: 3.4em; }
 }
 
 @media (max-width: 640px) {
@@ -536,7 +566,7 @@ h2 span { color: #d89b00; }
   .brand { gap: 9px; }
   .header-logo { height: 44px; width: 190px; }
   .hero { display: block; min-height: 0; padding: 118px 22px 78px; }
-  .hero h1 { font-size: clamp(43px, 12vw, 62px); line-height: 1.1; }
+  .hero h1 { font-size: clamp(2.6875rem, 12vw, 3.875rem); line-height: 1.1; }
   .hero-lead { font-size: 15px; }
   .mobile-break { display: block; }
   .hero-actions { align-items: flex-start; flex-direction: column; gap: 17px; margin-top: 29px; }
@@ -549,7 +579,7 @@ h2 span { color: #d89b00; }
   .section-wrap { padding-left: 23px; padding-right: 23px; }
   .about-section { padding-bottom: 90px; padding-top: 92px; }
   .about-grid { gap: 25px; grid-template-columns: 1fr; margin-top: 28px; }
-  h2 { font-size: clamp(34px, 9vw, 44px); }
+  h2 { font-size: clamp(2.125rem, 9vw, 2.75rem); }
   .about-copy { font-size: 13px; padding-left: 20px; }
   .about-copy .lead-copy { font-size: 16px; }
   .business-section, .career-section { padding: 88px 0; }
@@ -569,9 +599,9 @@ h2 span { color: #d89b00; }
   .service-row.is-visible { transform: none; }
   .service-title { gap: 7px; }
   .service-title svg { height: 20px; width: 20px; }
-  .service-title h3 { font-size: clamp(13.5px, 4.2vw, 18px); white-space: nowrap; }
+  .service-title h3 { font-size: clamp(0.84375rem, 4.2vw, 1.125rem); white-space: nowrap; }
   .service-note {
-    font-size: clamp(10px, 3vw, 12px);
+    font-size: clamp(0.625rem, 3vw, 0.75rem);
     padding: 4px 2px;
     white-space: nowrap;
   }
@@ -580,13 +610,17 @@ h2 span { color: #d89b00; }
   .feature-row { padding: 22px 2px; }
   .feature-row h3 { font-size: 17px; }
   .experience-stats { grid-column: 1; }
-  .experience-stat-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .experience-stat { min-height: 125px; min-width: 0; padding: 18px 14px; }
-  .experience-stat strong { font-size: clamp(22px, 7.2vw, 30px); white-space: nowrap; }
+  .experience-stat-grid { grid-auto-rows: 1fr; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .experience-stat {
+    min-height: clamp(104px, 18vw, 118px);
+    min-width: 0;
+    padding: clamp(10px, 3vw, 16px) clamp(8px, 3vw, 12px);
+  }
+  .experience-stat strong { font-size: clamp(1.375rem, 7.2vw, 1.875rem); white-space: nowrap; }
+  .experience-stat p { font-size: clamp(0.6875rem, 3.2vw, 0.8125rem); min-height: 1.7em; }
   .onboarding-list { grid-template-columns: 1fr; margin-top: 36px; }
-  .onboarding-step { min-height: 0; padding: 22px 0 58px; }
-  .onboarding-step + .onboarding-step { border-left: 0; padding-left: 0; }
-  .step-content h3 { font-size: 16px; }
+  .onboarding-step { padding: 22px 12px; }
+  .step-title { font-size: 16px; }
   .career-support { margin-top: 25px; padding: 24px 20px; }
   .support-tags { gap: 10px; }
   .company-section { gap: 33px; grid-template-columns: 1fr; padding-bottom: 92px; padding-top: 92px; }

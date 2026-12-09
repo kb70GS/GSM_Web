@@ -29,21 +29,21 @@ const services = [
   {
     title: 'SNSマーケティング',
     description:
-      '企業や店舗の発信を、企画・制作・運用・改善まで一貫して支援します。',
+      '企業・店舗向けに、SNS発信の目的と課題を整理し、企画・制作・運用・改善を支援します。公開後の反応を振り返り、次の発信や運用の見直しにつなげます。',
     icon: Camera,
     note: '企画・運用・改善',
   },
   {
     title: 'SNSメディア',
     description:
-      'SNSメディアを企画・制作・運営し、届けたい情報を必要な人へつなげます。',
+      'SNSで情報を届けたい企業・店舗向けに、メディアの企画・制作・運営を支援します。届けたい相手と内容を整理し、投稿後の反応を見ながら企画・運営を見直し、必要な人へ継続して情報を届けることを目指します。',
     icon: Video,
     note: '企画・制作・運営',
   },
   {
-    title: 'SNSマーケ研修',
+    title: 'SNSマーケティング研修',
     description:
-      '基礎から企画、制作、運用まで。現場経験をもとに実践力を育てます。',
+      '企業・店舗のSNS担当者や運用を学びたい方に向けて、基礎から企画・制作・運用まで学ぶ機会を提供します。実践と振り返りを通じ、現場で活かせる運用力の習得を目指します。',
     icon: BookOpen,
     note: '知識を実践へ',
   },
@@ -74,25 +74,25 @@ const onboardingSteps = [
   {
     title: 'オリエンテーション',
     description:
-      '会社と事業を理解し、経験や挑戦したいことを共有します。',
+      '会社や事業の内容を知り、SNSマーケティングの仕事の全体像をつかみます。\nこれまでの経験や挑戦したいことを共有し、入社後の目標を一緒に整理します。',
     icon: Compass,
   },
   {
     title: 'SNSマーケティング研修',
     description:
-      'SNSの特徴、企画、制作、運用の基本を学びます。',
+      'SNSの特徴を理解し、企画の考え方や制作・運用の基本を学びます。\n投稿の目的や届けたい相手を考えながら、実務で活かすための土台をつくります。',
     icon: GraduationCap,
   },
   {
     title: 'チームで実務に参加',
     description:
-      '企画・制作・運用に参加し、チームと相談しながら経験を積みます。',
+      'チームの一員として、SNSの企画・制作・運用に参加します。\nメンバーと相談しながら実務を進め、知識を実際の経験に結びつけていきます。',
     icon: BriefcaseBusiness,
   },
   {
     title: '振り返りとキャリア相談',
     description:
-      '取り組みを振り返り、担当業務と身につけたいスキルを一緒に考えます。',
+      '取り組んだ業務を振り返り、できたことや課題、今後身につけたいスキルを整理します。\n担当業務やキャリアの方向性について相談し、次の目標を一緒に考えます。',
     icon: RefreshCcw,
   },
 ];
@@ -139,8 +139,8 @@ function App() {
   return (
     <div className="site-shell">
       <header className={`site-header${scrolled ? ' is-scrolled' : ''}`}>
-        <a className="brand" href="#top" onClick={closeMenu} aria-label="GSマーケティング トップ">
-          <img className="header-logo" src="/images/gs-logo-header.png" alt="GSマーケティング" />
+        <a className="brand" href="#top" onClick={closeMenu} aria-label="株式会社ＧＳマーケティング トップ">
+          <img className="header-logo" src="/images/gs-logo-header.png" alt="株式会社ＧＳマーケティング" />
         </a>
         <nav className={`main-nav${menuOpen ? ' is-open' : ''}`} aria-label="メインナビゲーション">
           {navItems.map((item) => (
@@ -161,18 +161,17 @@ function App() {
       <main id="top">
         <section className="hero">
           <div className="hero-copy" data-reveal>
-            <p className="eyebrow"><span /> GSマーケティング</p>
+            <p className="eyebrow"><span /> 株式会社ＧＳマーケティング</p>
             <h1>伝えたいを、<br />届くものへ。<br /><em>SNSで動かす。</em></h1>
             <p className="hero-lead">
-              現場発想の企画と発信で、<br className="mobile-break" />
-              人と企業の未来を動かす。
+              企業・店舗向けのSNS運用支援とSNSマーケティング研修。課題整理から実践まで支援します。
             </p>
             <div className="hero-actions">
               <a className="button button-primary" href="#business">
                 事業内容を見る <ArrowDown size={17} />
               </a>
               <a className="text-link" href="#about">
-                GSマーケティングについて <ArrowDown size={16} />
+                株式会社ＧＳマーケティングについて <ArrowDown size={16} />
               </a>
             </div>
           </div>
@@ -198,7 +197,7 @@ function App() {
                 SNSマーケティングの最前線から、企画、運用、人材育成まで。一つのチームでつなぎます。
               </p>
               <p>
-                SNSマーケティング、SNSメディア、SNSマーケ研修。現場で磨いた知見を、企業の成長と個人の挑戦へ。
+                SNSマーケティング、SNSメディア、SNSマーケティング研修。現場で磨いた知見を、企業の成長と個人の挑戦へ。
               </p>
               <p>
                 発信する側も、受け取る側も大切にする。その両方を知るからこそ、人や企業の想いを正しく届かせます。
@@ -281,22 +280,18 @@ function App() {
               </p>
             </div>
             <ol className="onboarding-list">
-              {onboardingSteps.map((step) => (
-                <li className="onboarding-step" key={step.title} data-reveal>
-                  {(() => {
-                    const Icon = step.icon;
-                    return (
-                      <div className="step-icon" aria-hidden="true">
-                        <Icon size={23} strokeWidth={2} />
-                      </div>
-                    );
-                  })()}
-                  <div className="step-content">
-                    <h3>{step.title}</h3>
-                    <p>{step.description}</p>
-                  </div>
-                </li>
-              ))}
+              {onboardingSteps.map((step) => {
+                const Icon = step.icon;
+                return (
+                  <li className="onboarding-step" key={step.title} data-reveal>
+                    <div className="step-icon" aria-hidden="true">
+                      <Icon size={23} strokeWidth={2} />
+                    </div>
+                    <h3 className="step-title">{step.title}</h3>
+                    <p className="step-description">{step.description}</p>
+                  </li>
+                );
+              })}
             </ol>
             <div className="career-support" data-reveal>
               <div className="support-heading">
@@ -306,7 +301,7 @@ function App() {
               <p>研修と実務を見据えた相談の機会で、実践力とキャリアを支えます。</p>
               <div className="support-tags">
                 <span><Check size={14} /> 新人研修・サポート</span>
-                <span><Check size={14} /> SNS研修</span>
+                <span><Check size={14} /> SNSマーケティング研修</span>
                 <span><Check size={14} /> チームでの相談</span>
                 <span><Check size={14} /> キャリア支援</span>
               </div>
@@ -320,14 +315,14 @@ function App() {
             <h2>会社概要</h2>
           </div>
           <dl className="company-details">
-            <div><dt>社名</dt><dd>GSマーケティング<br /><span className="company-english-name">（Global Social Marketing）</span></dd></div>
+            <div><dt>社名</dt><dd>株式会社ＧＳマーケティング<br /><span className="company-english-name">（Global Social Marketing）</span></dd></div>
             <div><dt>代表者</dt><dd>深川慎之介</dd></div>
             <div>
               <dt>事業内容</dt>
               <dd>
                 <span>SNSマーケティング</span>
                 <span>SNSメディア</span>
-                <span>SNSマーケ研修</span>
+                <span>SNSマーケティング研修</span>
               </dd>
             </div>
             <div><dt>資本金</dt><dd>1,000,000円</dd></div>
@@ -352,7 +347,7 @@ function App() {
           </nav>
         </div>
         <div className="footer-bottom">
-          <p>© {new Date().getFullYear()} GSマーケティング</p>
+          <p>© {new Date().getFullYear()} 株式会社ＧＳマーケティング</p>
         </div>
       </footer>
     </div>
